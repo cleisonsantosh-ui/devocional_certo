@@ -58,10 +58,4 @@ function mostrarOferta() {
     ir(7);
 }
 
-// Checkout
-document.getElementById('ck-form').addEventListener('submit', function (e) {
-    e.preventDefault();
-    window.location.href = 'https://pay.kiwify.com.br/ZB4g2NN';
-});
-
 
